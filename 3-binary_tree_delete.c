@@ -9,13 +9,11 @@
 
 void binary_tree_delete(binary_tree_t *tree)
 {
-    binary_tree_t *node;
+	if (tree == NULL)
+		return;
+	binary_tree_delete(tree->left);
+	binary_tree_delete(tree->right);
+	free(tree);
 
-	if (node == NULL)
-        return;
-    free_tree(node->left);
-    free_tree(node->right);
-    free(node);
-
-    return(0);
+	return;
 }
