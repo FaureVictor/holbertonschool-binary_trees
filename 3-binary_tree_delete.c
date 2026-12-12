@@ -13,9 +13,9 @@ void binary_tree_delete(binary_tree_t *tree)
 
 	if (node == NULL)
         return;
-    free_tree(node->left)
-    free_tree(node->right)
-    free(node)
+    free_tree(node->left);
+    free_tree(node->right);
+    free(node);
 
     return(0);
 }
